@@ -1,0 +1,13 @@
+ensemble|ensemble.py|
+ft_frozen_s42|train_2b_ft.py|--cache runs/clip2a/clip_cache.npz --align zsess --init runs/zsess_s7/best.pt --l_nce 1 --l_ce 1 --debias --clip frozen --seed 42
+ft_last1_s42|train_2b_ft.py|--cache runs/clip2a/clip_cache.npz --align zsess --init runs/zsess_s7/best.pt --l_nce 1 --l_ce 1 --debias --clip last1 --clip_lr 1e-5 --seed 42
+ft_lora8_s42|train_2b_ft.py|--cache runs/clip2a/clip_cache.npz --align zsess --init runs/zsess_s7/best.pt --l_nce 1 --l_ce 1 --debias --clip lora --lora_r 8 --clip_lr 1e-4 --seed 42
+ft_last2_s42|train_2b_ft.py|--cache runs/clip2a/clip_cache.npz --align zsess --init runs/zsess_s7/best.pt --l_nce 1 --l_ce 1 --debias --clip last2 --clip_lr 1e-5 --seed 42
+ft_frozen_s7|train_2b_ft.py|--cache runs/clip2a/clip_cache.npz --align zsess --init runs/zsess_s7/best.pt --l_nce 1 --l_ce 1 --debias --clip frozen --seed 7
+ft_last1_s7|train_2b_ft.py|--cache runs/clip2a/clip_cache.npz --align zsess --init runs/zsess_s7/best.pt --l_nce 1 --l_ce 1 --debias --clip last1 --clip_lr 1e-5 --seed 7
+ft_lora8_s7|train_2b_ft.py|--cache runs/clip2a/clip_cache.npz --align zsess --init runs/zsess_s7/best.pt --l_nce 1 --l_ce 1 --debias --clip lora --lora_r 8 --clip_lr 1e-4 --seed 7
+ft_last2_s7|train_2b_ft.py|--cache runs/clip2a/clip_cache.npz --align zsess --init runs/zsess_s7/best.pt --l_nce 1 --l_ce 1 --debias --clip last2 --clip_lr 1e-5 --seed 7
+ft_frozen_s123|train_2b_ft.py|--cache runs/clip2a/clip_cache.npz --align zsess --init runs/zsess_s7/best.pt --l_nce 1 --l_ce 1 --debias --clip frozen --seed 123
+ft_last1_s123|train_2b_ft.py|--cache runs/clip2a/clip_cache.npz --align zsess --init runs/zsess_s7/best.pt --l_nce 1 --l_ce 1 --debias --clip last1 --clip_lr 1e-5 --seed 123
+ft_lora8_s123|train_2b_ft.py|--cache runs/clip2a/clip_cache.npz --align zsess --init runs/zsess_s7/best.pt --l_nce 1 --l_ce 1 --debias --clip lora --lora_r 8 --clip_lr 1e-4 --seed 123
+ft_last2_s123|train_2b_ft.py|--cache runs/clip2a/clip_cache.npz --align zsess --init runs/zsess_s7/best.pt --l_nce 1 --l_ce 1 --debias --clip last2 --clip_lr 1e-5 --seed 123

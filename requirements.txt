@@ -1,0 +1,11 @@
+# Task 1 ran in the course environment IDLF26 (PyTorch 2.5.1).
+torch==2.5.1
+numpy
+pandas
+scipy        # scripts/stats.py
+# Task 2 (CLIP retrieval, BERTScore)
+transformers==4.46.3
+bert_score
+Pillow
+# report figures
+matplotlib

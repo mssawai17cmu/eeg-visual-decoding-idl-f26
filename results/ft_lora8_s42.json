@@ -1,0 +1,142 @@
+{
+ "num_queries": 5200,
+ "pool_size": 4046,
+ "R@1": 0.0003846153846153846,
+ "classR@1": 0.09134615384615384,
+ "R@3": 0.0007692307692307692,
+ "classR@3": 0.12615384615384614,
+ "R@5": 0.0021153846153846153,
+ "classR@5": 0.14192307692307693,
+ "MAP": 0.003431740496962865,
+ "classMAP": 0.13570382023068409,
+ "perclassMAP": {
+  "aeroplane": 0.10856702017432489,
+  "bicycle": 0.1077360830510462,
+  "bird": 0.0858134212859378,
+  "boat": 0.14064933360219045,
+  "bottle": 0.1264099664378128,
+  "bus": 0.10448231986626622,
+  "car": 0.16027943069847522,
+  "cat": 0.22532737479489182,
+  "chair": 0.11083752937563501,
+  "cow": 0.12614234151378398,
+  "diningtable": 0.12133100573442258,
+  "dog": 0.14208434421561353,
+  "flower": 0.23401486121321805,
+  "horse": 0.11279775354334069,
+  "motorbike": 0.09962434238179645,
+  "person": 0.20750669236494412,
+  "sheep": 0.12913137882348752,
+  "sofa": 0.1318313771271398,
+  "train": 0.1188869860019283,
+  "tvmonitor": 0.1206228424074263
+ },
+ "median_rank": 1422,
+ "chance_R@1": 0.00024715768660405336,
+ "BERTScore_F1_raw": 0.8658022880554199,
+ "BERTScore_F1_rescaled": 0.20486889779567719,
+ "BERTScore_success_rate_raw>0.7": 1,
+ "CLIPScore_matched_mean": 0.14001351594924927,
+ "CLIPScore_mismatched_mean": 0.0951709970831871,
+ "text_drift_mean_cos_to_original": 0.8056032657623291,
+ "text_pool_mean_pairwise_cos": 0.22331221401691437,
+ "text_pool_mean_pairwise_cos_original": 0.5157636404037476,
+ "per_subject_R@1": {
+  "sub-02": 0,
+  "sub-03": 0,
+  "sub-05": 0,
+  "sub-09": 0,
+  "sub-14": 0.0025,
+  "sub-15": 0,
+  "sub-17": 0,
+  "sub-19": 0,
+  "sub-20": 0,
+  "sub-23": 0,
+  "sub-24": 0.0025,
+  "sub-28": 0,
+  "sub-29": 0
+ },
+ "args": {
+  "data": "/projects/bjor/ngandotra/11785-gp-eeg/ds005589",
+  "cache": "runs/clip2a/clip_cache.npz",
+  "out": "runs/ft_lora8_s42",
+  "init": "runs/zsess_s7/best.pt",
+  "align": "zsess",
+  "clip": "lora",
+  "clip_model": "openai/clip-vit-base-patch32",
+  "clip_lr": 0.0001,
+  "lora_r": 8,
+  "lora_alpha": 16,
+  "mlp": false,
+  "l_nce": 1,
+  "l_cos": 0,
+  "l_kd": 0,
+  "l_ce": 1,
+  "debias": true,
+  "epochs": 60,
+  "patience": 12,
+  "bs": 256,
+  "lr": 0.0005,
+  "wd": 0.05,
+  "seed": 42,
+  "smoke": false
+ },
+ "trainable_params": 1861221,
+ "trainable_params_eeg": 1664613,
+ "trainable_params_clip": 196608,
+ "clip_text_params_total": 63624704,
+ "best_epoch": 6,
+ "best_val_classMAP": 0.13819724325674074,
+ "tau": 0.0674021914601326,
+ "minutes": 8.467332708835603,
+ "examples": [
+  {
+   "true": "Dog meeting other animals on gravel ground",
+   "retrieved": "Red bus parked on a suburban street"
+  },
+  {
+   "true": "Sheep grazing on a green grassy field",
+   "retrieved": "Person standing on grassy field near shrubs"
+  },
+  {
+   "true": "Wooden diningtable with chairs and rug",
+   "retrieved": "Sofa with glass coffee table and bowl"
+  },
+  {
+   "true": "Black folding sports chair on plain floor",
+   "retrieved": "Person smiling beside blooming white flowers"
+  },
+  {
+   "true": "Aeroplane parked at airport terminal gate",
+   "retrieved": "Bottle on white table with orange chairs"
+  },
+  {
+   "true": "Sheep grazing on sunlit grassy field",
+   "retrieved": "Cow resting on dry sandy ground"
+  },
+  {
+   "true": "Dog standing in snowy forest clearing",
+   "retrieved": "Flower with white petals near a fence"
+  },
+  {
+   "true": "Red sofa bed with light yellow sheets",
+   "retrieved": "Blue city bus turning on a busy street"
+  },
+  {
+   "true": "Sofa with quilted cover and plaid pillow",
+   "retrieved": "White flower with insect on green grass"
+  },
+  {
+   "true": "Blue boat resting on a rocky shore",
+   "retrieved": "Cat lying on dry grassy ground"
+  },
+  {
+   "true": "Fluffy orange cat resting on a couch",
+   "retrieved": "Cow grazing on dry grassy plain"
+  },
+  {
+   "true": "Black cat resting on dry grass",
+   "retrieved": "Person in green outfit sitting on blanket"
+  }
+ ]
+}

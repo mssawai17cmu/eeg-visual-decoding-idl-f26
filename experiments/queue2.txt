@@ -1,0 +1,10 @@
+fc_none_s42|train_task1_align.py|--arch fc --heads shared --drop 0 --wd 0 --lr 5e-5 --smooth 0 --epochs 100 --patience 20 --align none --seed 42
+fc_zsess_s42|train_task1_align.py|--arch fc --heads shared --drop 0 --wd 0 --lr 5e-5 --smooth 0 --epochs 100 --patience 20 --align zsess --seed 42
+demean_s42|train_task1_align.py|--heads shared --aug --drop 0.5 --wd 0.1 --lr 5e-4 --epochs 80 --patience 20 --align demean --seed 42
+b_init_zsess|train_2b_align.py|--align zsess --cache runs/clip2a/clip_cache.npz --init runs/zsess_s7/best.pt --l_nce 1 --l_ce 1 --debias
+fc_none_s7|train_task1_align.py|--arch fc --heads shared --drop 0 --wd 0 --lr 5e-5 --smooth 0 --epochs 100 --patience 20 --align none --seed 7
+fc_zsess_s7|train_task1_align.py|--arch fc --heads shared --drop 0 --wd 0 --lr 5e-5 --smooth 0 --epochs 100 --patience 20 --align zsess --seed 7
+fc_none_s123|train_task1_align.py|--arch fc --heads shared --drop 0 --wd 0 --lr 5e-5 --smooth 0 --epochs 100 --patience 20 --align none --seed 123
+fc_zsess_s123|train_task1_align.py|--arch fc --heads shared --drop 0 --wd 0 --lr 5e-5 --smooth 0 --epochs 100 --patience 20 --align zsess --seed 123
+demean_s7|train_task1_align.py|--heads shared --aug --drop 0.5 --wd 0.1 --lr 5e-4 --epochs 80 --patience 20 --align demean --seed 7
+demean_s123|train_task1_align.py|--heads shared --aug --drop 0.5 --wd 0.1 --lr 5e-4 --epochs 80 --patience 20 --align demean --seed 123

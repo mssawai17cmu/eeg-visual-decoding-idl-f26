@@ -1,0 +1,141 @@
+{
+ "results": {
+  "num_queries": 4046,
+  "pool_size": 4046,
+  "R@1": 0.27706376668314386,
+  "classR@1": 0.9668808699950568,
+  "R@3": 0.44809688581314877,
+  "classR@3": 0.9809688581314879,
+  "R@5": 0.5353435491843797,
+  "classR@5": 0.986406327236777,
+  "MAP": 0.3994500100897956,
+  "classMAP": 0.8307952155395942,
+  "perclassMAP": {
+   "aeroplane": 0.9487187418357222,
+   "bicycle": 0.9267885435403374,
+   "bird": 0.837896640218596,
+   "boat": 0.8875194223213493,
+   "bottle": 0.9082346447987765,
+   "bus": 0.9115014145997345,
+   "car": 0.6827187960519608,
+   "cat": 0.8162802423669665,
+   "chair": 0.7058696220844867,
+   "cow": 0.7636371666860635,
+   "diningtable": 0.9319024802646517,
+   "dog": 0.7264981800138298,
+   "flower": 0.9655501884903384,
+   "horse": 0.9509944711716278,
+   "motorbike": 0.7662996439075676,
+   "person": 0.5397314682454329,
+   "sheep": 0.7279453260463944,
+   "sofa": 0.7554410050597226,
+   "train": 0.9210386137438925,
+   "tvmonitor": 0.9512501544701762
+  },
+  "median_rank": 5,
+  "chance_R@1": 0.00024715768660405336,
+  "BERTScore_F1_raw": 0.9329889416694641,
+  "BERTScore_F1_rescaled": 0.6029546856880188,
+  "BERTScore_success_rate_raw>0.7": 1,
+  "BERTScore_success_rate_rescaled>0.7": 0.3524468610973801,
+  "BERTScore_F1_raw_excluding_exact_hits": 0.9073072075843811,
+  "CLIPScore_matched_mean": 0.7555738687515259,
+  "CLIPScore_mismatched_mean": 0.3623914122581482,
+  "CLIPScore_retrieved_mean": 0.7963219285011292,
+  "model": "openai/clip-vit-base-patch32",
+  "seed": 0,
+  "minutes": 6.314578227202097
+ },
+ "examples": [
+  {
+   "image": "000013",
+   "true": "Cow grazing on green grass near tree",
+   "retrieved": "Cow resting on grass near fallen logs",
+   "rank_of_true": 11
+  },
+  {
+   "image": "000026",
+   "true": "Car driving on a track near trees",
+   "retrieved": "White car racing on a paved track",
+   "rank_of_true": 2
+  },
+  {
+   "image": "000028",
+   "true": "Orange cat sitting on a patterned blanket",
+   "retrieved": "Orange cat sitting on carpeted floor",
+   "rank_of_true": 3
+  },
+  {
+   "image": "000029",
+   "true": "Dog standing on gravel casting shadow",
+   "retrieved": "Dog with collar standing on light floor",
+   "rank_of_true": 2
+  },
+  {
+   "image": "000031",
+   "true": "White and red train passing through rail tracks",
+   "retrieved": "Red double-decker train at a modern station",
+   "rank_of_true": 9
+  },
+  {
+   "image": "000039",
+   "true": "tvmonitor beside kitchen sink and refrigerator",
+   "retrieved": "Old computer with a tvmonitor and keyboard",
+   "rank_of_true": 91
+  },
+  {
+   "image": "000040",
+   "true": "Bird with pink and gray feathers on leaves",
+   "retrieved": "Bird with pink and gray feathers on leaves",
+   "rank_of_true": 1
+  },
+  {
+   "image": "000053",
+   "true": "Cat lying on a wooden stool with toys",
+   "retrieved": "Cat lying on a wooden stool with toys",
+   "rank_of_true": 1
+  },
+  {
+   "image": "000054",
+   "true": "Articulated bus parked near green hills",
+   "retrieved": "Articulated bus at a city bus stop",
+   "rank_of_true": 4
+  },
+  {
+   "image": "000067",
+   "true": "Aeroplane taxiing on a runway grass nearby",
+   "retrieved": "Aeroplane taxiing near large airport hangar",
+   "rank_of_true": 92
+  },
+  {
+   "image": "000071",
+   "true": "Police car parked on city street",
+   "retrieved": "Police car parked on a city street",
+   "rank_of_true": 2
+  },
+  {
+   "image": "000074",
+   "true": "Car parked on driveway with open doors",
+   "retrieved": "Red car with open trunk near houses",
+   "rank_of_true": 2
+  },
+  {
+   "image": "000079",
+   "true": "Dog resting on a patterned couch",
+   "retrieved": "Dog with brown ears indoors on couch",
+   "rank_of_true": 7
+  },
+  {
+   "image": "000088",
+   "true": "Rusty train beside an old railway station",
+   "retrieved": "Steam train displayed inside a wooden depot",
+   "rank_of_true": 9
+  },
+  {
+   "image": "000117",
+   "true": "Aeroplane taking off from wet runway",
+   "retrieved": "Aeroplane landing on a wet runway",
+   "rank_of_true": 3
+  }
+ ]
+}

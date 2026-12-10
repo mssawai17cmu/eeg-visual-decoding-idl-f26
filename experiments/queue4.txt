@@ -1,0 +1,16 @@
+fc_none_s1|train_task1_align.py|--arch fc --heads shared --drop 0 --wd 0 --lr 5e-5 --smooth 0 --epochs 100 --patience 20 --align none --seed 1
+fc_none_s2|train_task1_align.py|--arch fc --heads shared --drop 0 --wd 0 --lr 5e-5 --smooth 0 --epochs 100 --patience 20 --align none --seed 2
+fc_none_s3|train_task1_align.py|--arch fc --heads shared --drop 0 --wd 0 --lr 5e-5 --smooth 0 --epochs 100 --patience 20 --align none --seed 3
+fc_none_s4|train_task1_align.py|--arch fc --heads shared --drop 0 --wd 0 --lr 5e-5 --smooth 0 --epochs 100 --patience 20 --align none --seed 4
+fc_none_s5|train_task1_align.py|--arch fc --heads shared --drop 0 --wd 0 --lr 5e-5 --smooth 0 --epochs 100 --patience 20 --align none --seed 5
+fc_zsess_s1|train_task1_align.py|--arch fc --heads shared --drop 0 --wd 0 --lr 5e-5 --smooth 0 --epochs 100 --patience 20 --align zsess --seed 1
+fc_zsess_s2|train_task1_align.py|--arch fc --heads shared --drop 0 --wd 0 --lr 5e-5 --smooth 0 --epochs 100 --patience 20 --align zsess --seed 2
+fc_zsess_s3|train_task1_align.py|--arch fc --heads shared --drop 0 --wd 0 --lr 5e-5 --smooth 0 --epochs 100 --patience 20 --align zsess --seed 3
+fc_zsess_s4|train_task1_align.py|--arch fc --heads shared --drop 0 --wd 0 --lr 5e-5 --smooth 0 --epochs 100 --patience 20 --align zsess --seed 4
+fc_zsess_s5|train_task1_align.py|--arch fc --heads shared --drop 0 --wd 0 --lr 5e-5 --smooth 0 --epochs 100 --patience 20 --align zsess --seed 5
+zsess_s1|train_task1_align.py|--heads shared --aug --drop 0.5 --wd 0.1 --lr 5e-4 --epochs 80 --patience 20 --align zsess --seed 1
+zsess_s2|train_task1_align.py|--heads shared --aug --drop 0.5 --wd 0.1 --lr 5e-4 --epochs 80 --patience 20 --align zsess --seed 2
+zsess_s3|train_task1_align.py|--heads shared --aug --drop 0.5 --wd 0.1 --lr 5e-4 --epochs 80 --patience 20 --align zsess --seed 3
+zsess_s4|train_task1_align.py|--heads shared --aug --drop 0.5 --wd 0.1 --lr 5e-4 --epochs 80 --patience 20 --align zsess --seed 4
+zsess_s5|train_task1_align.py|--heads shared --aug --drop 0.5 --wd 0.1 --lr 5e-4 --epochs 80 --patience 20 --align zsess --seed 5
+ens6|ensemble6.py|
